@@ -1,0 +1,19 @@
+{
+  "addons": {
+    "quick-memo-column@local.invalid": {
+      "updates": [
+        {
+          "version": "1.0.3",
+          "update_link": "https://raw.githubusercontent.com/sehyunphy/zotero-quick-memo/main/QuickMemo-1.0.3.xpi",
+          "update_hash": "sha256:ad124f3974a518ebd6d5d5857356110b5298b106c9b79c7d6624bd2a9be31ca2",
+          "applications": {
+            "zotero": {
+              "strict_min_version": "10.0",
+              "strict_max_version": "10.0.*"
+            }
+          }
+        }
+      ]
+    }
+  }
+}
